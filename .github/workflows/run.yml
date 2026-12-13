@@ -18,7 +18,7 @@ jobs:
 
       
 
-      - run: python main.py
+      - run: python app.py
 
       - uses: actions/upload-artifact@v4
         with:
